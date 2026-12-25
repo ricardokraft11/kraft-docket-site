@@ -1,0 +1,20 @@
+# Kraft Docket (Kraft Labs)
+
+> Primary-source cross-border judicial and regulatory docket intelligence database covering Brazilian and Italian court orders, insolvency filings, antitrust proceedings, and corporate disclosures affecting USD-denominated issuers and ADRs.
+
+## Product Summary
+- Service: B2B Legal & Court-Docket Intelligence Database (`https://dockets.kraftlabs.dev`)
+- Operator: Kraft Labs (`contato@kraftlabs.dev`)
+- Core Output: Automated monitoring, structured indexing, and literal English translation of public Brazilian (DJEN/CNJ, TJSP, TJRJ, CVM IPE, CADE) and Italian (eMarket STORAGE, AGCM, Gazzetta Ufficiale, TAR Lazio) official filings alongside US Chapter 15 / SEC EDGAR filings.
+- Editorial Standard: Primary-Source-Only. Every factual entry carries an explicit `[Court/Regulator, Case/Protocol No., Filing Date, Page/Paragraph]` anchor and literal original-language excerpt.
+- Disclaimer: Informational public-records database only. Not investment, financial, or legal advice.
+
+## Pages
+- Home: https://dockets.kraftlabs.dev/
+- Public Dossier Archive: https://dockets.kraftlabs.dev/dossiers/
+- Methodology & Citation Standard: https://dockets.kraftlabs.dev/methodology.html
+- Pricing & Licensing: https://dockets.kraftlabs.dev/pricing.html
+- Terms of Service: https://dockets.kraftlabs.dev/terms.html
+- Privacy Policy: https://dockets.kraftlabs.dev/privacy.html
+- Refund & Cancellation Policy: https://dockets.kraftlabs.dev/refund.html
+- Contact: https://dockets.kraftlabs.dev/contact.html
